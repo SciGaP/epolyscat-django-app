@@ -1,4 +1,3 @@
-import distutils
 import logging
 import os
 import subprocess
@@ -43,13 +42,13 @@ except ImportError:
 
     class develop(_develop):
         def run(self):
-            self.announce("Building JS code", level=distutils.log.INFO)
+            self.announce("Building JS code", level=logging.INFO)
             build_js()
             super().run()
 
     class install(_install):
         def run(self):
-            self.announce("Building JS code", level=distutils.log.INFO)
+            self.announce("Building JS code", level=logging.INFO)
             build_js()
             super().run()
 

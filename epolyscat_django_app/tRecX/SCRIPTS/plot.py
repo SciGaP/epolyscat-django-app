@@ -165,7 +165,7 @@ def allPlots(toggle_compare=False):
                 nr,nc=plot.layout(nSets)
                 gs = gridspec.GridSpec(nr,nc,height_ratios=[1]*nr)
                 fax=plt.figure(1)
-                cmap = plt.cm.get_cmap("gnuplot")
+                cmap = plt.get_cmap("gnuplot")
             else:
                 """ single axis --- all in one panel """
                 gs = gridspec.GridSpec(1,1,height_ratios=[1,])

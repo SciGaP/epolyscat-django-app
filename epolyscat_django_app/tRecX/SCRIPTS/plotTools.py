@@ -267,7 +267,7 @@ def adjustLogRange(vMin,vMax):
 
 
 def plotLinOrLog(axn,xGrid,yGrid,vMatr,flags,vMin=None,vMax=None):
-    cmap = plt.cm.get_cmap("gnuplot")
+    cmap = plt.get_cmap("gnuplot")
 
     vmin,vmax=getRange(flags,vMatr,"-vrange=")
     yMin,yMax=getRange(flags,yGrid,"-yrange=")
